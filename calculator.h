@@ -4,8 +4,8 @@
 class Calculator
 {
 	public:
-		int Add (double, double);
-		int Sub (double, double);
+	 	double  Add (double a , double b);
+		double Substract (double a , double b );
 };
 
 #endif//CALCULATOR_H

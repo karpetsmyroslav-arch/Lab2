@@ -1,0 +1,5 @@
+# ninja log v5
+1	23	1766031912918137165	CMakeFiles/calculator_lib.dir/calculator.cpp.o	71478641d67b350f
+24	37	1766031912933137528	libcalculator_lib.a	876590854eabab7d
+1	223	1766031913117141989	CMakeFiles/calculator_app.dir/main.cpp.o	143a1384e6afcece
+223	302	1766031913196575602	calculator_app	fdeb702cbd76b864

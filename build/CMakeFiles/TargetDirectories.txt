@@ -1,0 +1,4 @@
+/home/vboxuser/lab_2/calculator/build/CMakeFiles/calculator_lib.dir
+/home/vboxuser/lab_2/calculator/build/CMakeFiles/calculator_app.dir
+/home/vboxuser/lab_2/calculator/build/CMakeFiles/edit_cache.dir
+/home/vboxuser/lab_2/calculator/build/CMakeFiles/rebuild_cache.dir
